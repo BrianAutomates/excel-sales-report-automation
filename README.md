@@ -19,6 +19,3 @@ Automates merging multiple Excel sales files into a single standardized workbook
    python3 sales_report.py
 ## Second Portfolio Workflow: Two-Sheet Reconciliation
 See [`reconciliation_tool/README.md`](reconciliation_tool/README.md) for the automated **Orders vs. Invoices** reconciliation and variance audit tool (`reconcile.py`).
-
-## Second Portfolio Workflow: Two-Sheet Reconciliation
-See [`reconciliation_tool/README.md`](reconciliation_tool/README.md) for the automated **Orders vs. Invoices** reconciliation and variance audit tool (`reconcile.py`).
